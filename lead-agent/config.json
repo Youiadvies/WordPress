@@ -1,12 +1,24 @@
 {
   "google_api_key": "VUL-HIER-JE-GOOGLE-API-SLEUTEL-IN",
   "zoektermen": [
-    "accountantskantoor",
-    "makelaar"
+    "kapper",
+    "schoonheidssalon",
+    "restaurant",
+    "garagebedrijf",
+    "bouwbedrijf",
+    "schildersbedrijf",
+    "kledingwinkel",
+    "fietsenwinkel"
   ],
   "locaties": [
-    "Utrecht",
-    "Amersfoort"
+    "Amersfoort",
+    "Leusden",
+    "Soest",
+    "Baarn",
+    "Nijkerk",
+    "Bunschoten",
+    "Woudenberg",
+    "Hoogland"
   ],
   "max_per_zoekopdracht": 20,
   "mijn_bedrijf": "Youi Advies",

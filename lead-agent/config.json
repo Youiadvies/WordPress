@@ -1,0 +1,16 @@
+{
+  "google_api_key": "VUL-HIER-JE-GOOGLE-API-SLEUTEL-IN",
+  "zoektermen": [
+    "accountantskantoor",
+    "makelaar"
+  ],
+  "locaties": [
+    "Utrecht",
+    "Amersfoort"
+  ],
+  "max_per_zoekopdracht": 20,
+  "mijn_bedrijf": "Youi Advies",
+  "afzender_naam": "Jouw naam",
+  "mail_onderwerp": "Kennismaken met {my_company}?",
+  "mail_tekst": "Beste {company},\n\nIk kwam {company} in {location} tegen en denk dat wij elkaar kunnen helpen. Bij {my_company} ondersteunen we ondernemers zoals u met passend advies.\n\nHeeft u komende week 15 minuten voor een vrijblijvende kennismaking?\n\nMet vriendelijke groet,\n{sender_name}\n{my_company}"
+}
